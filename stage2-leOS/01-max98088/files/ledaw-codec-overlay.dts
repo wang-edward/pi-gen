@@ -53,6 +53,8 @@
 				compatible = "simple-audio-card";
 				simple-audio-card,name = "ledaw-max98088";
 				simple-audio-card,format = "i2s";
+				simple-audio-card,bitclock-master = <&codec_node>;
+				simple-audio-card,frame-master = <&codec_node>;
 				simple-audio-card,mclk-fs = <256>;
 
 				simple-audio-card,cpu {
