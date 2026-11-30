@@ -26,3 +26,5 @@ install -d /boot/firmware/overlays
 install -m 644 ledaw-codec-overlay.dtbo /boot/firmware/overlays/
 rm -rf /tmp/max98088
 EOF
+
+install -m 644 files/asound.conf "${ROOTFS_DIR}/etc/asound.conf"
