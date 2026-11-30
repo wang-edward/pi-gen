@@ -62,5 +62,7 @@ dtoverlay=ledaw-codec-overlay
 dtoverlay=uart4
 # codec 1V8 enable, codec clock enable (23, 24 on IOboard)
 gpio=22,23=op,dh
+# SWD to RP2350 (JP101/JP102)
+gpio=12,13=ip,pn
 enable_uart=1
 dtoverlay=disable-bt
