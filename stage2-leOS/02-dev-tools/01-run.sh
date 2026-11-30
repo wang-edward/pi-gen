@@ -8,7 +8,7 @@ curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs \
         --default-toolchain 1.100.0
 /opt/cargo/bin/rustup target add thumbv8m.main-none-eabihf
 chmod -R a+rX /opt/rustup /opt/cargo
-# TODO: remove once raylib-rs stops linking -lGLdispatch
+# TODO: remove once raylib-rs stops linking -lGLdispatch (raylib-rs/raylib-rs#358)
 ln -sf libGLdispatch.so.0 /usr/lib/aarch64-linux-gnu/libGLdispatch.so
 EOF
 
