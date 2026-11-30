@@ -1,3 +1,5 @@
 openocd
 pkg-config
 curl
+cmake
+libclang-dev
