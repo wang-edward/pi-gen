@@ -4,7 +4,8 @@ on_chroot << 'EOF'
 set -e
 export RUSTUP_HOME=/opt/rustup CARGO_HOME=/opt/cargo
 curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs \
-    | sh -s -- -y --profile minimal --component rustfmt,clippy --no-modify-path
+    | sh -s -- -y --profile minimal --component rustfmt,clippy --no-modify-path \
+        --default-toolchain 1.100.0
 /opt/cargo/bin/rustup target add thumbv8m.main-none-eabihf
 chmod -R a+rX /opt/rustup /opt/cargo
 EOF
